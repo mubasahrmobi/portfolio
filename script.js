@@ -71,16 +71,16 @@ addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; }
     p.x += p.vx; p.y += p.vy;
     if (p.x < 0 || p.x > W) p.vx *= -1;
     if (p.y < 0 || p.y > H) p.vy *= -1;
-    ctx.fillStyle = 'rgba(34,211,238,.7)';
+    ctx.fillStyle = 'rgba(61,119,102,.7)';
     ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 7); ctx.fill();
   }
   for (let i = 0; i < pts.length; i++) {
     for (let j = i + 1; j < pts.length; j++) {
       const d = Math.hypot(pts[i].x - pts[j].x, pts[i].y - pts[j].y);
-      if (d < 130) { ctx.strokeStyle = `rgba(34,211,238,${.18 * (1 - d / 130)})`; ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke(); }
+      if (d < 130) { ctx.strokeStyle = `rgba(61,119,102,${.18 * (1 - d / 130)})`; ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y); ctx.stroke(); }
     }
     const dm = Math.hypot(pts[i].x - mouse.x, pts[i].y - mouse.y);
-    if (dm < 160) { ctx.strokeStyle = `rgba(103,232,249,${.4 * (1 - dm / 160)})`; ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
+    if (dm < 160) { ctx.strokeStyle = `rgba(106,165,148,${.4 * (1 - dm / 160)})`; ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(mouse.x, mouse.y); ctx.stroke(); }
   }
   requestAnimationFrame(draw);
 })();
