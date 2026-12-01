@@ -2,7 +2,7 @@
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Typing effect
-const words = ['Web Developer', 'Front-End Engineer', 'Laravel & PHP Developer', 'WordPress Expert'];
+const words = ['Full-Stack Developer', 'Laravel Developer', 'Next.js & TypeScript Engineer', 'API Architect'];
 const typed = document.getElementById('typed');
 let w = 0, c = 0, del = false;
 (function type() {
