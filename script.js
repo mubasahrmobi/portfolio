@@ -62,7 +62,7 @@ document.querySelectorAll('.tilt').forEach(el => {
   try { renderer = new THREE.WebGLRenderer({ canvas: cv, alpha: true, antialias: true }); } catch (e) { return; }
   const scene = new THREE.Scene();
   const cam = new THREE.PerspectiveCamera(45, 1, .1, 100);
-  cam.position.z = 6;
+  cam.position.z = 9.5;
 
   scene.add(new THREE.AmbientLight(0xffffff, .7));
   const l1 = new THREE.PointLight(0x6AA594, 1.6, 30); l1.position.set(5, 5, 6); scene.add(l1);

@@ -144,3 +144,37 @@ footer{text-align:center;padding:28px;background:#000;color:rgba(255,255,255,.8)
   .cube-wrap{margin-left:20px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* project cards v2 */
+.projects .project{padding:0;display:flex;flex-direction:column}
+.shot{position:relative;margin:14px 14px 0;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,var(--tint),#fff);border:1px solid var(--bd);height:190px;transition:transform .5s}
+.project:hover .shot{transform:translateZ(30px) scale(1.02)}
+.bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#fff;border-bottom:1px solid var(--bd)}
+.bar i{width:8px;height:8px;border-radius:50%;background:#d5e3df}
+.bar span{margin-left:8px;flex:1;background:var(--tint2);border-radius:999px;padding:1px 12px;font-size:.7rem;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock{position:absolute;inset:36px 0 0;padding:12px;display:grid;gap:8px;grid-template-columns:34px 1fr 1fr;grid-template-rows:26px 1fr 1fr}
+.mock div{border-radius:8px;background:rgba(61,119,102,.18);animation:pulse 3s ease-in-out infinite}
+.mock .sb{grid-row:1/4;background:var(--a);opacity:.85}
+.mock .m1{grid-column:2/4;background:rgba(61,119,102,.3)}
+.mock .m2{background:#fff;box-shadow:0 4px 10px -4px rgba(61,119,102,.4);animation-delay:-.7s}
+.mock .m3{background:var(--c);opacity:.7;animation-delay:-1.4s}
+.mock .m4{grid-column:2/4;background:rgba(61,119,102,.12);animation-delay:-2s}
+@keyframes pulse{50%{opacity:.55}}
+.s-chat .mock{grid-template-columns:1fr 1fr}.s-chat .sb{display:none}.s-chat .m1{grid-column:1/3}.s-chat .m4{grid-column:1/3}
+.s-table .sb{display:none}.s-table .mock{grid-template-columns:1fr 1fr 1fr}.s-table .m1{grid-column:1/4}.s-table .m4{grid-column:1/4}
+.s-fit .sb{grid-row:1/4;grid-column:3;display:block}.s-fit .mock{grid-template-columns:1fr 1fr 34px}.s-fit .m1{grid-column:1/3}.s-fit .m4{grid-column:1/3}
+.s-map .m3{border-radius:50%}
+.num{position:absolute;right:12px;bottom:8px;font-family:'Space Grotesk';font-size:2.4rem;color:rgba(61,119,102,.25);line-height:1}
+.project .body{padding:22px 26px 26px;display:flex;flex-direction:column;flex:1;position:relative}
+.pic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--a);color:#fff;margin-bottom:14px;box-shadow:0 10px 22px -8px var(--a);transition:transform .4s}
+.project:hover .pic{transform:translateZ(40px) rotate(-8deg) scale(1.08)}
+.pic svg{width:22px;height:22px}
+.project .body h3,.project .body p,.project .body em{padding:0}
+.project .body h3{margin:0 0 8px;font-size:1.25rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:.75rem;font-weight:600;color:var(--a);background:var(--tint2);border:1px solid var(--bd);border-radius:999px;padding:3px 12px}
+.project em{margin-top:auto!important;padding-top:18px!important;display:flex;align-items:center;gap:6px;font-style:normal;color:var(--a);font-weight:600}
+.project em span{display:inline-block;transition:transform .3s}
+.project:hover em span{transform:translate(4px,-4px)}
+.more{border-style:dashed;background:var(--tint2);justify-content:center}
+.more .body{justify-content:center}
