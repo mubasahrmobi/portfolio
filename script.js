@@ -115,3 +115,14 @@ document.querySelectorAll('.tilt').forEach(el => {
     requestAnimationFrame(loop);
   })();
 })();
+
+
+// Scale live iframe previews to fit their browser frame
+const fit = () => document.querySelectorAll('.shot').forEach(s => {
+  const f = s.querySelector('.live'); if (!f) return;
+  const k = s.clientWidth / 1280;
+  f.style.transform = `scale(${k})`;
+  s.style.height = (36 + 800 * k) + 'px';
+  s.style.aspectRatio = 'auto';
+});
+fit(); addEventListener('resize', fit); addEventListener('load', fit);
