@@ -14,12 +14,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<canvas id="bg" aria-hidden="true"></canvas>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="cursor" aria-hidden="true"></div>
 <div class="progress" aria-hidden="true"></div>
 
 <header class="nav">
-  <a href="#home" class="logo">MH<span>.</span></a>
+  <a href="#home" class="logo"><b>M</b>ubashar<span>.</span></a>
   <nav>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
@@ -32,8 +32,8 @@
 <main>
 <section id="home" class="hero">
   <div class="hero-text">
-    <p class="eyebrow reveal">Hello! I'm</p>
-    <h1 class="reveal">Mubashar <span class="grad">Hussain</span></h1>
+    <p class="pill reveal"><i></i> Available for new projects</p>
+    <h1 class="reveal">Hi, I'm <span class="grad">Mubashar</span> Hussain</h1>
     <p class="role reveal">I'm a <span id="typed"></span><span class="caret">|</span></p>
     <p class="lead reveal">Full-stack developer building secure, scalable, high-performance web applications with Laravel, Next.js and TypeScript.</p>
     <div class="cta reveal">
@@ -41,33 +41,41 @@
       <a href="Mubashar_Hussain_CV.pdf" download class="btn ghost">Download CV</a>
     </div>
   </div>
-  <div class="hero-art reveal" aria-hidden="true">
-    <div class="orb"></div>
-    <div class="card-code tilt">
-      <div class="dots"><i></i><i></i><i></i></div>
-<pre><span class="k">const</span> <span class="v">developer</span> = {
-  name: <span class="s">"Mubashar"</span>,
-  stack: [<span class="s">"Laravel"</span>, <span class="s">"Next.js"</span>,
-          <span class="s">"TypeScript"</span>, <span class="s">"Vue"</span>],
-  deploys: <span class="s">"Vercel + Railway"</span>,
-  available: <span class="k">true</span>
-};</pre>
-    </div>
+  <div class="hero-art reveal">
+    <canvas id="three" aria-hidden="true"></canvas>
+    <span class="float f1">Laravel</span>
+    <span class="float f2">Next.js</span>
+    <span class="float f3">TypeScript</span>
+    <span class="float f4">Vue.js</span>
   </div>
   <a href="#about" class="scroll" aria-label="Scroll down"><span></span></a>
 </section>
 
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Laravel</span><span>Next.js</span><span>TypeScript</span><span>Vue.js</span><span>PHP</span><span>Supabase</span><span>Vercel</span><span>Railway</span><span>GraphQL</span><span>MySQL</span>
+    <span>Laravel</span><span>Next.js</span><span>TypeScript</span><span>Vue.js</span><span>PHP</span><span>Supabase</span><span>Vercel</span><span>Railway</span><span>GraphQL</span><span>MySQL</span>
+  </div>
+</div>
+
 <section class="stats">
-  <div class="stat reveal"><b data-count="4">0</b><span>+ Years experience</span></div>
-  <div class="stat reveal"><b data-count="7">0</b><span>+ Projects shipped</span></div>
-  <div class="stat reveal"><b data-count="2">0</b><span>Products built</span></div>
-  <div class="stat reveal"><b data-count="1">0</b><span>Laravel certification</span></div>
+  <div class="stat tilt reveal"><b data-count="4">0</b><span>+ Years experience</span></div>
+  <div class="stat tilt reveal"><b data-count="7">0</b><span>+ Projects shipped</span></div>
+  <div class="stat tilt reveal"><b data-count="2">0</b><span>Products built</span></div>
+  <div class="stat tilt reveal"><b data-count="1">0</b><span>Laravel certification</span></div>
 </section>
 
 <section id="about" class="split">
   <div class="reveal">
     <p class="tag">About me</p>
     <h2>Backend depth, <span class="grad">modern frontend</span></h2>
+    <div class="cube-wrap" aria-hidden="true">
+      <div class="cube">
+        <div class="face front">PHP</div><div class="face back">JS</div>
+        <div class="face right">TS</div><div class="face left">Vue</div>
+        <div class="face top">API</div><div class="face bottom">SQL</div>
+      </div>
+    </div>
   </div>
   <div class="reveal">
     <p>I'm a full-stack web developer with 4+ years of experience in backend development with Laravel and modern frontend development with Vue.js, Next.js and TypeScript.</p>
@@ -80,10 +88,10 @@
   <p class="tag reveal">Toolbox</p>
   <h2 class="reveal">Technologies I <span class="grad">work with</span></h2>
   <div class="skillgrid">
-    <div class="skillbox reveal"><h3>Backend</h3><div class="chips"><span>PHP</span><span>Laravel</span><span>Eloquent ORM</span><span>Livewire</span><span>Jetstream</span><span>Sanctum</span><span>REST APIs</span><span>GraphQL</span><span>MVC</span></div></div>
-    <div class="skillbox reveal"><h3>Frontend</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>JavaScript ES6+</span><span>Vue.js</span><span>jQuery</span><span>HTML5</span><span>CSS3</span><span>Tailwind</span><span>Bootstrap</span></div></div>
-    <div class="skillbox reveal"><h3>Data &amp; Auth</h3><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Firebase</span><span>JWT</span><span>OAuth2</span><span>Role-based access</span></div></div>
-    <div class="skillbox reveal"><h3>Tools &amp; Deploy</h3><div class="chips"><span>Vercel</span><span>Railway</span><span>Git / GitHub</span><span>Bitbucket</span><span>Postman</span><span>Composer</span><span>npm</span><span>PHPUnit</span><span>Laravel Dusk</span></div></div>
+    <div class="skillbox tilt reveal"><h3>Backend</h3><div class="chips"><span>PHP</span><span>Laravel</span><span>Eloquent ORM</span><span>Livewire</span><span>Jetstream</span><span>Sanctum</span><span>REST APIs</span><span>GraphQL</span><span>MVC</span></div></div>
+    <div class="skillbox tilt reveal"><h3>Frontend</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>JavaScript ES6+</span><span>Vue.js</span><span>jQuery</span><span>HTML5</span><span>CSS3</span><span>Tailwind</span><span>Bootstrap</span></div></div>
+    <div class="skillbox tilt reveal"><h3>Data &amp; Auth</h3><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>Supabase</span><span>Firebase</span><span>JWT</span><span>OAuth2</span><span>Role-based access</span></div></div>
+    <div class="skillbox tilt reveal"><h3>Tools &amp; Deploy</h3><div class="chips"><span>Vercel</span><span>Railway</span><span>Git / GitHub</span><span>Bitbucket</span><span>Postman</span><span>Composer</span><span>npm</span><span>PHPUnit</span><span>Laravel Dusk</span></div></div>
   </div>
 </section>
 
@@ -148,22 +156,25 @@
 </section>
 
 <section id="contact" class="contact">
-  <p class="tag reveal">Work inquiry</p>
-  <h2 class="reveal">Have a project in mind? <span class="grad">Let's talk.</span></h2>
-  <div class="cta reveal">
-    <a class="btn" href="mailto:mubashirch49@gmail.com">Email me</a>
-    <a class="btn ghost" href="https://www.linkedin.com/in/mubashar-hussain-05851930a/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn ghost" href="https://github.com/mubasahrmobi" target="_blank" rel="noopener">GitHub</a>
-  </div>
-  <div class="social reveal">
-    <a href="mailto:mubashirch49@gmail.com">mubashirch49@gmail.com</a>
-    <a href="https://www.instagram.com/mubashar335/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.facebook.com/profile.php?id=61565704782935" target="_blank" rel="noopener">Facebook</a>
+  <div class="contact-box reveal">
+    <p class="tag">Work inquiry</p>
+    <h2>Have a project in mind? <span>Let's talk.</span></h2>
+    <div class="cta">
+      <a class="btn light" href="mailto:mubashirch49@gmail.com">Email me</a>
+      <a class="btn ghost-light" href="https://www.linkedin.com/in/mubashar-hussain-05851930a/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost-light" href="https://github.com/mubasahrmobi" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="social">
+      <a href="mailto:mubashirch49@gmail.com">mubashirch49@gmail.com</a>
+      <a href="https://www.instagram.com/mubashar335/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61565704782935" target="_blank" rel="noopener">Facebook</a>
+    </div>
   </div>
 </section>
 </main>
 
 <footer>© <span id="year">2026</span> Mubashar Hussain. All rights reserved.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
